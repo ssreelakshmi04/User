@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Web App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <form id="messageForm">
+        <label for="nameInput">Name:</label>
+        <input type="text" id="nameInput" name="name" required>
+
+        <label for="messageInput">Message:</label>
+        <textarea id="messageInput" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <div id="responseMessage"></div>
+
+    
+
+
+<script src="/static/script.js" defer></script>
+</body>
+</html>
