@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, request, jsonify, send_file
 
 app = Flask(__name__)
@@ -31,4 +32,4 @@ def submit_message():
         return jsonify({"status": "error", "message": "Request must be JSON."}), 415
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True, port=int(os.environ.get("PORT", 5000)))

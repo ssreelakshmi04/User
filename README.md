@@ -20,7 +20,10 @@ A full-stack application built with Python.
 
 ```
 User/
+├── Dockerfile
+├── README.md
 ├── app.py
+├── docker-compose.yml
 ├── requirements.txt
 ├── static
 ├── templates
